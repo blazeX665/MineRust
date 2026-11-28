@@ -1,0 +1,16 @@
+[package]
+name = "minerust"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+
+[dependencies]
+glutin = "0.29"
+gl = "0.14"
+glam = "0.24"
+
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
